@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('nome', 100);
             $table->decimal('preco', 10,2);
             $table->decimal('CA', 10,2);
-            $table->interger('quantidade');
+            $table->integer('quantidade');
             $table->timestamps();
         });
     }
